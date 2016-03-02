@@ -7,17 +7,17 @@ Webpack Babel Starter
 
 #####Setup
 
-You only have to do this **once** to setup your `./build` directory as a git folder following the `gh-pages` branch.
+You only have to do this **once** to setup your `./build/dist` directory as a git folder following the `gh-pages` branch.
 
 From the root of your project:
 
 ```shell
 npm run build
-npm run clean-build
-cd build
+npm run clean-dist
+cd build/dist
 git clone https://github.com/username/awesome-repository-name.git ./
 git checkout --orphan gh-pages
-cd ..
+cd ../..
 ```
 
 #####Deploy
@@ -26,8 +26,9 @@ From the root of your project:
 
 ```shell
 npm run build-prod
-cd build
+cd build/dist
 git add .
 git commit -m "new version"
 git push -u origin gh-pages
+cd ../..
 ```
