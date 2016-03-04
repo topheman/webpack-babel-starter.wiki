@@ -1,6 +1,9 @@
 Webpack Babel Starter
 =====================
 
+* [Deploy](#deploy)
+* [FAQ](#faq)
+
 ###Deploy
 
 ####Github pages
