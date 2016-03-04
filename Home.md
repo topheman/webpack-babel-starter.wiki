@@ -34,3 +34,5 @@ cd ../..
 ```
 
 Your distribution version will be versionned in the `gh-pages` branch [like this](https://github.com/topheman/webpack-babel-starter/tree/gh-pages) and made available on your [github pages](https://topheman.github.io/webpack-babel-starter/).
+
+**Note**: This process can be applied to any hosting service that uses git for deployment (like heroku for example).
