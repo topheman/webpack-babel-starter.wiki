@@ -32,3 +32,5 @@ git commit -m "new version"
 git push -u origin gh-pages
 cd ../..
 ```
+
+Your distribution version will be versionned in the `gh-pages` branch [like this](https://github.com/topheman/webpack-babel-starter/tree/gh-pages) and made available on your [github pages](https://topheman.github.io/webpack-babel-starter/).
