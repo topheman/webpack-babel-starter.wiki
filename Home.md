@@ -36,3 +36,51 @@ cd ../..
 Your distribution version will be versionned in the `gh-pages` branch [like this](https://github.com/topheman/webpack-babel-starter/tree/gh-pages) and made available on your [github pages](https://topheman.github.io/webpack-babel-starter/).
 
 **Note**: This process can be applied to any hosting service that uses git for deployment (like heroku for example).
+
+###FAQ
+
+####I make some changes in my source code, I don't see them reloading
+
+Check your console (chrome devtools or terminal) for eslint errors and fix the errors.
+
+####My code seems OK but eslint keeps throwing warnings
+
+The eslint configuration is very strict. It's based on [eslint-config-airbnb](https://github.com/airbnb/javascript/tree/eslint-config-airbnb-v5.0.1/packages/eslint-config-airbnb). I invite you to customize the `.eslintrc` file so that it fits your codestyle.
+
+If you feel like it is too strict, you can remove [eslint-config-airbnb](https://github.com/airbnb/javascript/tree/eslint-config-airbnb-v5.0.1/packages/eslint-config-airbnb) by removing the following from `.eslintrc`
+
+```js
+"extends": "airbnb/base"
+```
+
+Otherwise, you can temporary disable the linter using `LINTER=false npm start` or completly remove it (also remove it from the npm task `test` so that you could commit).
+
+####I don't want to use sass but an other css pre-processor
+
+In the `webpack.config.js` file, replace the loader handling `.scss` files by the loader for your pre-processor (like less, stylus ...). The workflow will stay the same (url and file loaders will keep behaving the same way).
+
+####Why isn't there hot-reloading ?
+
+Hot reloading is React specific. This boilerplate aims to be framework agnostic. You can add it using [gaearon/react-transform-hmr](https://github.com/gaearon/react-transform-hmr).
+
+####I want to use multiple output chunks of JavaScript
+
+To include the right chunks in your index file, customize `src/index.ejs`, add them after the conditional :
+
+```js
+<% if (!htmlWebpackPlugin.options.MODE_DEV_SERVER) { %><script ...
+```
+
+####How do I start with a fresh git repo from your boilerplate ?
+
+You may want to use this boilerplate for your next project, but you'd like to start without all my commits ... Just clone it and remove the `.git` folder.
+
+```shell
+git clone https://github.com/topheman/webpack-babel-starter.git my-project
+cd my-project
+rm -rf .git
+git init
+git add .
+git commit -m "chore(*): import topheman/webpack-babel-starter boilerplate"
+git remote add origin https://github.com/username/my-project-repo-name.git
+```
