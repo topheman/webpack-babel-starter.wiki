@@ -42,7 +42,7 @@ Your distribution version will be versionned in the `gh-pages` branch [like this
 
 ###FAQ
 
-####<a name="fail-reload"></a>I make some changes in my source code, I don't see them reloading
+####I make some changes in my source code, I don't see them reloading
 
 Check your console (chrome devtools or terminal) for eslint errors and fix the errors.
 
