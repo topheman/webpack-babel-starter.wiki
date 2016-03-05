@@ -87,3 +87,7 @@ git add .
 git commit -m "chore(*): import topheman/webpack-babel-starter boilerplate"
 git remote add origin https://github.com/username/my-project-repo-name.git
 ```
+
+####What is this "contributing" folder ?
+
+If you don't plan to contribute to the project, you can remove it, it contains tools (like test suites) used when developping this boilerplate. [More infos](https://github.com/topheman/webpack-babel-starter/tree/master/contributing).
