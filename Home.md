@@ -62,9 +62,15 @@ Otherwise, you can temporary disable the linter using `LINTER=false npm start` o
 
 In the `webpack.config.js` file, replace the loader handling `.scss` files by the loader for your pre-processor (like less, stylus ...). The workflow will stay the same (url and file loaders will keep behaving the same way).
 
+<a id="react-hot-reload"></a>
 ####Why isn't there hot-reloading ?
 
-Hot reloading is React specific. This boilerplate aims to be framework agnostic. You can add it using [gaearon/react-transform-hmr](https://github.com/gaearon/react-transform-hmr).
+Hot reloading is React specific. This boilerplate aims to be framework agnostic. You can add it using [gaearon/react-transform-hmr](https://github.com/gaearon/react-transform-hmr). You should checkout how I implemented it on the following projects (with the same workflow):
+
+* [topheman/react-es6-redux](https://github.com/topheman/react-es6-redux) (React/Redux/Github Api)
+* [topheman/d3-react-experiments](https://github.com/topheman/d3-react-experiments) (React/d3)
+
+This is explained in [this commit](https://github.com/topheman/react-es6-redux/commit/aa19dd9112fc8623f7e76c23b19599a3e7faeae0).
 
 ####I want to use multiple output chunks of JavaScript
 
